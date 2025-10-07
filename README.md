@@ -136,6 +136,6 @@ Puedes añadir tus variantes sin alterar el resto del código.
 
 ## 🏁 Autor y licencia
 
-**Autor:** [Tu nombre o institución]  
+**Autor:** Víctor Pineda Ribes 
 **Licencia:** Uso libre para fines educativos y administrativos.  
 **Compatibilidad:** Probado en Windows, macOS y Linux.
